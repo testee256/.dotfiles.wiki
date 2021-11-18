@@ -26,3 +26,7 @@ tar zxf vimspector-linux-1472261046.tar.gz -C ~/.vim/pack
 
 # Operation
 * Key mapping: https://github.com/puremourning/vimspector#mappings
+
+# Configuration
+https://puremourning.github.io/vimspector/configuration.html#exception-breakpoints
+
