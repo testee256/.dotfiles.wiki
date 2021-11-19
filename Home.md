@@ -29,4 +29,6 @@ tar zxf vimspector-linux-1472261046.tar.gz -C ~/.vim/pack
 
 # Configuration
 https://puremourning.github.io/vimspector/configuration.html#exception-breakpoints
+https://puremourning.github.io/vimspector-web/demo-setup.html
+https://github.com/puremourning/vimspector#python-remote-debugging
 
