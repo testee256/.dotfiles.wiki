@@ -27,6 +27,10 @@ Plugin 'puremourning/vimspector'
 :LspInstallServer
 ./install_gadget.py --all
 
+## Install widgets
+vscode-cpptool
+pydebug
+
 ## Operation
 * Key mapping: https://github.com/puremourning/vimspector#mappings
 
