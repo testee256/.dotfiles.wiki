@@ -36,6 +36,10 @@ https://puremourning.github.io/vimspector-web/demo-setup.html
 https://github.com/puremourning/vimspector#python-remote-debugging
 
 # nvim
+
+1. download application
 curl -LO https://github.com/neovim/neovim/releases/latest/download/nvim.appimage
 chmod u+x nvim.appimage
+2. if see error "requires python3 support":
+pip3 install neovim
 
