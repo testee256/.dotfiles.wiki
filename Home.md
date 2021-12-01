@@ -3,29 +3,35 @@ Welcome to the .dotfiles wiki!
 # Vimspector
 
 ## Reference
-https://github.com/puremourning/vimspector
-https://app.tettra.co/teams/home-ytg4346/pages/vimspector
+
+* https://github.com/puremourning/vimspector
+* https://app.tettra.co/teams/home-ytg4346/pages/vimspector
 
 ## Install latest vim (>=8.2)
+```bash
 sudo add-apt-repository ppa:jonathonf/vim
 sudo apt update
 sudo apt install vim
+```
 
 ## download tar ball
-
+```bash
 // https://github.com/puremourning/vimspector/releases
 // wget https://github.com/puremourning/vimspector/releases/download/1472261046/vimspector-linux-1472261046.tar.gz
 
 // mkdir -p ~/.vim/pack
 // tar zxf vimspector-linux-1472261046.tar.gz -C ~/.vim/pack
+```
 
 ## Add following to vimrc
 Plugin 'puremourning/vimspector'
 " vimspector                                                                                                                                                                                                                                                                                                          # packadd! vimspector                                                                                                                                                                                                                                                                                                   let g:vimspector_enable_mappings = 'HUMAN'    
 
 ## start vim to enable language server
+```bash
 :LspInstallServer
 ./install_gadget.py --all
+```
 
 ## Install widgets
 vscode-cpptool
@@ -42,8 +48,11 @@ https://github.com/puremourning/vimspector#python-remote-debugging
 # nvim
 
 1. download application
+```bash
 curl -LO https://github.com/neovim/neovim/releases/latest/download/nvim.appimage
 chmod u+x nvim.appimage
+```
 2. if see error "requires python3 support":
+```bash
 pip3 install neovim
-
+```
