@@ -56,3 +56,12 @@ chmod u+x nvim.appimage
 ```bash
 pip3 install neovim
 ```
+
+2.1 Make sure vim and python dll are both 32 or 64 bit
+2.2 Tell vim where to find the python dll by either
+2.2.1 Make python path searchable, e.g., SET PATH=C:\Users\magictree\AppData\Local\Programs\Python\Python310;%PATH%
+2.2.2 Or, add following to .vimrc
+```bash
+set pythonthreedll=C:\Users\magictree\AppData\Local\Programs\Python\Python310\python310.dll
+set pythonthreehome=C:\Users\magictree\AppData\Local\Programs\Python\Python310
+```
